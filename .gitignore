@@ -1,0 +1,15 @@
+target/
+.tools/
+.m2/
+.downloads/
+.runtime/
+*.log
+.build/
+dist/
+Abrir InfinityDesk.lnk
+output/
+data/
+*.pkgid
+.env
+.env.*
+!.env.example
